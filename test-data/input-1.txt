@@ -1,0 +1,6 @@
+# Fire torpedoes alternately
+GT4500,5,0,5,0
+TORPEDO,SINGLE  # primary
+TORPEDO,SINGLE  # secondary
+TORPEDO,SINGLE  # primary again
+TORPEDO,SINGLE  # secondary again
