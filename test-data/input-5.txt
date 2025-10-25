@@ -1,0 +1,5 @@
+# Primary never fails, secondary always fails
+GT4500,2,0,2,1.0
+TORPEDO,SINGLE  # primary
+TORPEDO,SINGLE  # secondary (should fail)
+TORPEDO,ALL     # primary success, secondary fail
